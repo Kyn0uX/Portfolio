@@ -14,7 +14,7 @@ export const site = {
   name: 'Kyle',
   title: 'Full-Stack Developer',
   tagline:
-    'Eager to become a full-stack developer — I build with Nuxt, Laravel, and Node, test what ships, and design with Figma and Adobe tools.',
+    'Full-stack developer at Baguio LGU. I build with Nuxt, Laravel, and Node, test what I ship, and design in Figma.',
   metaDescription:
     'Kyle — full-stack developer in training, Baguio Philippines. JavaScript, Java, Laravel, Nuxt, React, PostgreSQL, QA, and UI/UX.',
   githubBio: {
@@ -36,7 +36,7 @@ export const site = {
     ],
   },
   email: 'kydev1323@gmail.com',
-  github: 'https://github.com/DevKyLeOfficial',
+  github: 'https://github.com/Kyn0uX',
   linkedin: 'https://www.linkedin.com/in/kylejoshuanoelalvaro/',
   location: 'Baguio City, Philippines',
   /** IANA timezone — Philippines uses Asia/Manila (PHT, UTC+8, no daylight saving). */
@@ -71,14 +71,15 @@ export const site = {
     },
   ],
   heroStack: ['JavaScript', 'Nuxt', 'Laravel', 'Tailwind CSS', 'Node.js', 'React', 'PostgreSQL'],
+  /** Keeps same groups + items as skillGroups + skills (Tech stack section) */
   devStats: [
-  'Programming Languages — JavaScript, Java, PHP',
-  'Frameworks & Libraries — Nuxt, Vue, React, Laravel, Bootstrap, Tailwind CSS',
-  'Runtime & Version Control — Node.js, Git',
-  'Database Management — PostgreSQL, MySQL',
-  'Design & Media — Figma, Photoshop, Lightroom, Premiere Pro',
-  'Additional Knowledge — QA, Debugging, C++, and Web Security'
-],
+    'Programming Languages — JavaScript, Java, Assembly, HTML, CSS',
+    'Frameworks & Libraries — Nuxt, Vue.js, React, Laravel (Blade), Bootstrap, Tailwind CSS',
+    'Databases — MySQL, PostgreSQL',
+    'Development Tools — Git, GitHub, Visual Studio Code, Node.js',
+    'Design & Multimedia — Figma, Photoshop, Lightroom, Premiere Pro, After Effects',
+    'Development Practices — Quality Assurance (QA), Debugging, Web Security, Web Vulnerability Assessment, PHP, Python, C++, C#',
+  ],
   contact: {
     intro:
       'Open for work or collaborations. Email is the fastest way to reach me.',
@@ -118,8 +119,9 @@ export const site = {
   ],
 
   about: [
-    'I am Kyle—based in Baguio and eager to grow into a full-stack developer. I work with JavaScript, Java, PHP, Laravel, Nuxt, React, and Tailwind, and I care about QA, UI/UX, and shipping reliable web systems.',
-    'At Baguio LGU I build and maintain web systems as Information System Analyst 1. In the other hand I also mentor students, collaborate with peers, contribute to tech communities, and keep leveling up design and media tools (Figma, Photoshop, Premiere Pro) alongside backend and security basics.',
+    "I'm Kyle, a full-stack developer based in Baguio. I work as an Information System Analyst 1 at the Baguio LGU, where I build and maintain web systems that the office uses every day.",
+    'Most of my work is in JavaScript, using Vue.js, Nuxt, React, and Tailwind CSS on the front end, with Laravel and PostgreSQL behind it. I test endpoints with Postman and Insomnia, and I spend a good amount of time on QA and debugging so what I ship actually holds up.',
+    "I'm still growing in web security and vulnerability assessment, and I work with MySQL, PHP, Python, C++, and C# when a project needs them. Outside of code, I mentor students, work with fellow developers, and take part in tech communities. I also use Figma, Photoshop, and Premiere Pro for the design side of my projects.",
   ],
 
   skillGroups: [
@@ -200,6 +202,16 @@ export const site = {
       image: '/uploads/Projects/Ecoswims.png',
     },
     {
+      id: 'portfolio',
+      name: 'Developer Portfolio',
+      tag: 'Open source',
+      year: '2026',
+      summary:
+        'This site — Nuxt 3, Vue 3, Tailwind, smooth scroll, credential gallery, and static deploy to GitHub Pages.',
+      stack: ['Nuxt', 'Vue', 'Tailwind CSS', 'TDesign'],
+      image: '/uploads/Projects/portfolio.png',
+    },
+    {
       id: 'tictactoe',
       name: 'Tic Tac Toe',
       tag: 'Basic web game',
@@ -210,7 +222,7 @@ export const site = {
       image: '/uploads/Projects/tictactoe.png',
       button: {
         label: 'Play',
-        url: 'https://devkyleofficial.github.io/Titactoe-Game/',
+        url: 'https://kyn0ux.github.io/Titactoe-Game/',
       },
     },
   ],
