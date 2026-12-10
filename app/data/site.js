@@ -16,23 +16,23 @@ export const site = {
   tagline:
     'Eager to become a full-stack developer — I build with Nuxt, Laravel, and Node, test what ships, and design with Figma and Adobe tools.',
   metaDescription:
-    'Kyle — full-stack developer in training, Baguio Philippines. JavaScript, Java, Python, Laravel, Nuxt, React, PostgreSQL, QA, and UI/UX.',
+    'Kyle — full-stack developer in training, Baguio Philippines. JavaScript, Java, Laravel, Nuxt, React, PostgreSQL, QA, and UI/UX.',
   githubBio: {
     headline: 'Eager to become a Full Stack Developer',
     learningIntro: "I'm currently learning",
     learning: [
       'JavaScript',
       'Java',
-      'Tailwind CSS',
-      'C++',
-      'Python',
-      'Laravel',
+      'Vue',
+      'Nuxt',
+      'HTML/CSS',
+      'TypeScript',
       'Photoshop',
       'Adobe Premiere Pro',
-      'After Effects',
       'MySQL',
       'Basic Web Vulnerabilities',
-      'Assembly (machine language)',
+      'Assembly (Machine Language)',
+
     ],
   },
   email: 'kydev1323@gmail.com',
@@ -70,12 +70,15 @@ export const site = {
       certificate: '/uploads/Certificates/Course Completion Endpoint Security by CISCO.png',
     },
   ],
-  heroStack: ['JavaScript', 'Nuxt', 'Laravel', 'Tailwind CSS', 'Node.js', 'Python'],
+  heroStack: ['JavaScript', 'Nuxt', 'Laravel', 'Tailwind CSS', 'Node.js', 'React', 'PostgreSQL'],
   devStats: [
-    'Stacks I use — Git, Java, JS, PHP, Python, Laravel, React, Nuxt, Node, PostgreSQL',
-    'Design & media — Figma, Photoshop, Lightroom, Premiere Pro',
-    'QA, debugging, and growing in MySQL, C++, and web security',
-  ],
+  'Programming Languages — JavaScript, Java, PHP',
+  'Frameworks & Libraries — Nuxt, Vue, React, Laravel, Bootstrap, Tailwind CSS',
+  'Runtime & Version Control — Node.js, Git',
+  'Database Management — PostgreSQL, MySQL',
+  'Design & Media — Figma, Photoshop, Lightroom, Premiere Pro',
+  'Additional Knowledge — QA, Debugging, C++, and Web Security'
+],
   contact: {
     intro:
       'Open for work or collaborations. Email is the fastest way to reach me.',
@@ -115,7 +118,7 @@ export const site = {
   ],
 
   about: [
-    'I am Kyle—based in Baguio and eager to grow into a full-stack developer. I work with JavaScript, Java, Python, PHP, Laravel, Nuxt, React, and Tailwind, and I care about QA, UI/UX, and shipping reliable web systems.',
+    'I am Kyle—based in Baguio and eager to grow into a full-stack developer. I work with JavaScript, Java, PHP, Laravel, Nuxt, React, and Tailwind, and I care about QA, UI/UX, and shipping reliable web systems.',
     'At Baguio LGU I build and maintain web systems as Information System Analyst 1. In the other hand I also mentor students, collaborate with peers, contribute to tech communities, and keep leveling up design and media tools (Figma, Photoshop, Premiere Pro) alongside backend and security basics.',
   ],
 
@@ -129,7 +132,7 @@ export const site = {
   ],
 
   skills: {
-    languages: ['HTML/CSS', 'JavaScript', 'Java', 'PHP', 'Python', 'C++'],
+    languages: ['HTML/CSS', 'JavaScript', 'Java', 'PHP', 'Python'],
     frameworks: ['React', 'Vue', 'Nuxt', 'Node.js', 'Laravel', 'Tailwind CSS'],
     data: ['MySQL', 'PostgreSQL'],
     creative: ['Figma', 'Photoshop', 'Lightroom', 'Premiere Pro', 'After Effects'],
@@ -138,7 +141,6 @@ export const site = {
       'JavaScript',
       'Java',
       'Tailwind CSS',
-      'C++',
       'Python',
       'Laravel',
       'Photoshop',
