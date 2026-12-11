@@ -31,18 +31,20 @@ function timeParts(time) {
           v-for="(entry, i) in site.stackLog"
           :key="`${entry.time}-${i}`"
           v-reveal="{ type: 'left', delay: i * 90 }"
-          class="glass liquid-border grid gap-3 rounded-2xl px-6 py-5 sm:grid-cols-[7.25rem_minmax(0,1fr)] sm:items-start sm:gap-8"
+          class="glass grid gap-3 rounded-2xl px-6 py-5 transition hover:border-white/14 sm:grid-cols-[7.25rem_minmax(0,1fr)] sm:items-start sm:gap-8"
         >
           <time
-            class="flex shrink-0 flex-col font-display text-lg font-bold leading-tight text-emerald-400"
+            class="flex shrink-0 flex-col font-display text-lg font-bold leading-tight text-slate-200"
           >
             <span>{{ timeParts(entry.time).primary }}</span>
-            <span v-if="timeParts(entry.time).secondary">{{ timeParts(entry.time).secondary }}</span>
+            <span v-if="timeParts(entry.time).secondary" class="text-sky-400/90">{{
+              timeParts(entry.time).secondary
+            }}</span>
           </time>
           <div class="min-w-0">
             <ul
               v-if="eventLines(entry.event).length > 1"
-              class="list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-400 marker:text-emerald-400 sm:text-base"
+              class="list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-400 marker:text-sky-500/70 sm:text-base"
             >
               <li v-for="(line, j) in eventLines(entry.event)" :key="j">
                 {{ line }}

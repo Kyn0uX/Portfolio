@@ -61,10 +61,10 @@ function onBgError() {
       />
       <div
         v-if="showBg"
-        class="absolute inset-0 bg-[#071018]/25"
+        class="absolute inset-0 bg-[#060a14]/25"
       />
       <div
-        class="absolute inset-0 bg-gradient-to-b from-[#071018]/75 from-0% via-[#071018]/15 via-45% to-[#071018]/80"
+        class="absolute inset-0 bg-gradient-to-b from-[#060a14]/75 from-0% via-[#060a14]/15 via-45% to-[#060a14]/80"
       />
       <div
         v-if="showBg"
@@ -85,7 +85,7 @@ function onBgError() {
 
         <a
           :href="`mailto:${site.email}`"
-          class="mt-8 inline-block font-mono text-lg font-medium text-emerald-400 underline-offset-4 transition hover:text-emerald-300 hover:underline sm:text-xl"
+          class="mt-8 inline-block font-mono text-lg font-medium text-slate-200 underline-offset-4 transition hover:text-sky-300 hover:underline sm:text-xl"
         >
           {{ site.email }}
         </a>
@@ -115,7 +115,7 @@ function onBgError() {
             :href="site.github"
             target="_blank"
             rel="noopener noreferrer"
-            class="font-mono text-slate-300 transition hover:text-emerald-400"
+            class="font-mono text-slate-300 transition hover:text-sky-400"
           >
             GitHub
           </a>
@@ -125,7 +125,7 @@ function onBgError() {
             :href="site.linkedin"
             target="_blank"
             rel="noopener noreferrer"
-            class="font-mono text-slate-300 transition hover:text-emerald-400"
+            class="font-mono text-slate-300 transition hover:text-sky-400"
           >
             LinkedIn
           </a>

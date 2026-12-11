@@ -49,9 +49,7 @@ export default defineNuxtConfig({
         },
         { name: 'theme-color', content: '#071018' },
       ],
-      htmlAttrs: {
-        class: 'is-loading',
-      },
+      htmlAttrs: {},
       link: [
         { rel: 'icon', type: 'image/png', href: '/uploads/Favi.png' },
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },

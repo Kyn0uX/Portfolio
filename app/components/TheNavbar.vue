@@ -135,7 +135,7 @@ const navMain = computed(() => site.nav.filter((item) => item.id !== 'contact'))
     >
       <template #header>
         <span class="font-mono text-sm font-semibold uppercase tracking-wider text-slate-100">
-          <span class="text-emerald-400">$</span> ./menu.sh
+          <span class="text-sky-400">$</span> ./menu.sh
         </span>
       </template>
 
@@ -147,7 +147,7 @@ const navMain = computed(() => site.nav.filter((item) => item.id !== 'contact'))
           class="nav-drawer-link"
           @click="closeDrawer"
         >
-          <span class="text-emerald-400/90">→</span>
+          <span class="text-sky-400/90">→</span>
           {{ item.label }}
         </a>
       </nav>

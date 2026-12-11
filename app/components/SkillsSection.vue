@@ -20,7 +20,7 @@ const groups = computed(() => {
           class="neo-surface flex h-full min-w-0 flex-col rounded-3xl p-6 transition hover:shadow-glass sm:p-7"
         >
           <header class="shrink-0 border-b border-white/10 pb-4">
-            <p v-if="group.sectionTag" class="font-mono text-xs text-emerald-400/90">
+            <p v-if="group.sectionTag" class="section-kicker-sm">
               {{ group.sectionTag }}
             </p>
             <h3 class="mt-1 font-display text-lg font-bold tracking-tight text-slate-100 sm:text-xl">

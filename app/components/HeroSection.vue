@@ -34,7 +34,7 @@ function closeBadgeCertificate() {
     class="scroll-section relative flex min-h-[100svh] flex-col justify-center overflow-x-clip px-4 pb-20 pt-24 sm:px-5 sm:pb-24 sm:pt-28"
   >
     <div
-      class="pointer-events-none absolute inset-0 opacity-[0.06]"
+      class="pointer-events-none absolute inset-0 opacity-[0.07]"
       aria-hidden="true"
       style="
         background-image: linear-gradient(rgba(255, 255, 255, 0.15) 1px, transparent 1px),
@@ -53,7 +53,7 @@ function closeBadgeCertificate() {
             v-reveal="{ type: 'blur' }"
             class="mb-3 font-mono text-sm text-slate-400"
           >
-            <span class="text-emerald-400">$</span> ./run portfolio<span class="animate-pulse text-emerald-300">_</span>
+            <span class="text-sky-400">$</span> ./run portfolio<span class="animate-pulse text-sky-300">_</span>
           </p>
 
           <h1
@@ -72,7 +72,7 @@ function closeBadgeCertificate() {
                 >
               </template>
             </ClientOnly><span
-              class="hero-cursor ml-0.5 inline-block font-mono font-normal text-emerald-400"
+              class="hero-cursor ml-0.5 inline-block font-mono font-normal text-sky-400"
               aria-hidden="true"
             >|</span>
           </h1>
@@ -81,12 +81,12 @@ function closeBadgeCertificate() {
             v-reveal="{ type: 'up', delay: 120 }"
             class="mt-4 font-display text-[clamp(1.35rem,4vw,2.25rem)] font-bold text-slate-200"
           >
-            I'm <span class="text-gradient-emerald">{{ site.name }}</span>
+            I'm <span class="text-gradient-accent">{{ site.name }}</span>
           </p>
 
           <p
             v-reveal="{ type: 'up', delay: 180 }"
-            class="mt-2 font-mono text-sm text-emerald-400/90"
+            class="mt-2 font-mono text-sm text-slate-400"
           >
             &gt; {{ site.title }}
           </p>
@@ -105,7 +105,7 @@ function closeBadgeCertificate() {
             class="mt-5 min-h-[2rem] break-words font-mono text-sm text-slate-100 sm:text-base"
           >
             <span class="text-slate-500">const focus =</span>
-            "<span class="text-teal-300">{{ roleLine }}</span><span class="animate-pulse text-emerald-400">|</span>"
+            "<span class="text-violet-300">{{ roleLine }}</span><span class="animate-pulse text-sky-400">|</span>"
           </p>
 
           <div
@@ -113,20 +113,20 @@ function closeBadgeCertificate() {
             class="mt-8 flex flex-col gap-4 sm:mt-10 sm:flex-row sm:items-center"
           >
             <a
-              href="#projects"
+              href="#contact"
               class="btn-metal inline-flex items-center justify-center rounded-xl px-6 py-3 font-mono text-sm font-semibold transition"
             >
-              git clone projects
+              open contact.sh
             </a>
             <TButton
               theme="default"
               variant="outline"
               size="large"
               tag="a"
-              href="#about"
-              class="!rounded-xl !border-white/20 !bg-white/5 !font-mono !text-slate-200 hover:!bg-white/10"
+              href="#projects"
+              class="!rounded-xl !border-white/20 !bg-white/5 !font-mono !text-slate-200 hover:!border-sky-400/35 hover:!bg-white/10 hover:!text-sky-200"
             >
-              cat README.md
+              git clone projects
             </TButton>
           </div>
 
@@ -134,9 +134,9 @@ function closeBadgeCertificate() {
             v-reveal="{ type: 'up', delay: 400 }"
             class="mt-10 grid grid-cols-1 gap-3 sm:mt-12 sm:grid-cols-3 sm:gap-4"
           >
-            <div class="neo-surface flex min-h-[5.25rem] min-w-0 flex-col rounded-2xl px-3 py-3 sm:px-4">
+            <div class="neo-surface status-open flex min-h-[5.25rem] min-w-0 flex-col rounded-2xl px-3 py-3 sm:px-4">
               <dt class="font-mono text-[10px] uppercase tracking-wide text-slate-500">status</dt>
-              <dd class="mt-1 flex-1 text-xs font-semibold leading-snug text-emerald-400 sm:text-sm">
+              <dd class="status-open__value mt-1 flex-1 text-xs font-semibold leading-snug sm:text-sm">
                 {{ site.availability }}
               </dd>
             </div>
@@ -175,7 +175,7 @@ function closeBadgeCertificate() {
               >
                 <button
                   type="button"
-                  class="group flex w-full flex-col items-center gap-2 rounded-xl border border-white/10 bg-slate-950/40 p-3 transition hover:border-emerald-400/50 hover:bg-slate-900/60"
+                  class="group flex w-full flex-col items-center gap-2 rounded-xl border border-white/10 bg-slate-950/40 p-3 transition hover:border-sky-400/50 hover:bg-slate-900/60"
                   :title="`Verify ${item.title} certificate`"
                   :aria-label="`Verify ${item.title} certificate`"
                   @click="openBadgeCertificate(item)"
@@ -191,7 +191,7 @@ function closeBadgeCertificate() {
                       @error="onMediaError(item.badge)"
                     />
                   </span>
-                  <span class="text-center text-xs font-semibold leading-tight text-slate-100 group-hover:text-emerald-300">
+                  <span class="text-center text-xs font-semibold leading-tight text-slate-100 group-hover:text-sky-300">
                     {{ item.title }}
                   </span>
                 </button>

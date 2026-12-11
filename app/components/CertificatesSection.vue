@@ -113,7 +113,7 @@ function closePreview() {
           class="mb-6 flex flex-wrap items-end justify-between gap-3 border-b border-white/10 pb-4"
         >
           <div>
-            <p class="font-mono text-xs text-emerald-400/90">// {{ section.id }}/</p>
+            <p class="section-kicker-sm"><span class="text-sky-400/70">//</span> {{ section.id }}/</p>
             <h3 class="font-display text-2xl font-bold tracking-tight text-slate-100 sm:text-3xl">
               {{ section.title }}
             </h3>
@@ -149,7 +149,7 @@ function closePreview() {
                 class="flex h-full flex-col items-center justify-center gap-2 p-4 text-center text-xs text-slate-400"
               >
                 <span
-                  class="flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-slate-900 font-mono text-sm font-bold text-emerald-400"
+                  class="flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-slate-900 font-mono text-sm font-bold text-slate-300"
                 >
                   {{ cert.order ?? '?' }}
                 </span>
@@ -161,8 +161,8 @@ function closePreview() {
             </button>
 
             <div class="flex flex-1 flex-col p-5">
-              <p class="text-xs font-semibold text-emerald-400">
-                <span class="font-mono text-slate-500">#{{ cert.order }}</span>
+              <p class="text-xs font-semibold text-slate-500">
+                <span class="font-mono">#{{ cert.order }}</span>
                 · {{ cert.issuer }} · {{ formatIssued(cert) }}
               </p>
               <h4 class="mt-2 font-display text-lg font-bold text-slate-100">{{ cert.title }}</h4>
@@ -172,7 +172,7 @@ function closePreview() {
               <button
                 v-if="cert.image"
                 type="button"
-                class="mt-4 rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-4 py-2 text-sm font-semibold text-emerald-400 transition hover:bg-emerald-500/20"
+                class="mt-4 rounded-lg border border-white/20 bg-white/5 px-4 py-2 text-sm font-semibold text-slate-200 transition hover:border-sky-400/40 hover:text-sky-200"
                 @click.stop="openPreview(cert)"
               >
                 Preview

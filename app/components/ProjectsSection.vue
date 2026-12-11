@@ -64,7 +64,7 @@ function closeFloatModal() {
           v-for="(project, i) in site.projects"
           :key="project.id"
           v-reveal="{ type: i % 2 ? 'right' : 'left', delay: i * 60 }"
-          class="liquid-border glass group overflow-hidden rounded-3xl transition hover:shadow-glass-lg"
+          class="glass group overflow-hidden rounded-3xl transition hover:border-white/15 hover:shadow-glass-lg"
         >
           <div
             v-if="introReady && isVisible(project.image)"
@@ -83,10 +83,10 @@ function closeFloatModal() {
           </div>
 
           <div class="p-6 sm:p-8">
-            <p class="text-xs font-semibold uppercase tracking-wide text-emerald-400">
+            <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">
               {{ project.tag }} · {{ project.year }}
             </p>
-            <h3 class="mt-2 font-display text-xl font-bold text-slate-100 group-hover:text-emerald-400">
+            <h3 class="mt-2 font-display text-xl font-bold text-slate-100 group-hover:text-sky-400">
               {{ project.name }}
             </h3>
             <p class="mt-3 text-sm leading-relaxed text-slate-400">
@@ -110,7 +110,7 @@ function closeFloatModal() {
               <button
                 v-if="project.button?.url"
                 type="button"
-                class="btn-metal inline-flex items-center justify-center rounded-xl px-5 py-2.5 font-mono text-sm font-semibold transition"
+                class="inline-flex items-center justify-center rounded-xl border border-white/20 bg-white/5 px-5 py-2.5 font-mono text-sm font-semibold text-slate-100 transition hover:border-sky-400/40 hover:bg-white/10 hover:text-sky-200"
                 @click="openPlayModal(project)"
               >
                 {{ project.button.label || 'Open' }}
@@ -118,7 +118,7 @@ function closeFloatModal() {
               <button
                 v-if="project.github"
                 type="button"
-                class="inline-flex items-center justify-center rounded-xl border border-white/20 bg-white/5 px-5 py-2.5 font-mono text-sm font-semibold text-slate-200 transition hover:border-emerald-400/40 hover:bg-white/10 hover:text-emerald-300"
+                class="inline-flex items-center justify-center rounded-xl border border-white/20 bg-white/5 px-5 py-2.5 font-mono text-sm font-semibold text-slate-200 transition hover:border-sky-400/40 hover:bg-white/10 hover:text-sky-300"
                 @click="openGithubModal(project)"
               >
                 GitHub
