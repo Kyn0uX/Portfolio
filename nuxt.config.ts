@@ -47,7 +47,7 @@ export default defineNuxtConfig({
           name: 'description',
           content: 'Kyle — full-stack developer portfolio. Projects, skills, and credentials.',
         },
-        { name: 'theme-color', content: '#071018' },
+        { name: 'theme-color', content: '#020806' },
       ],
       htmlAttrs: {},
       link: [

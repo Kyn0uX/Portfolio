@@ -4,12 +4,10 @@ import { site } from '~/data/site'
 const { mediaUrl, isVisible, onMediaError } = usePublicMedia()
 const introReady = inject('introReady', ref(true))
 
-const { display: helloLine, complete: helloDone } = useTypeIn('Hello World', {
-  msPerChar: 62,
-  startDelayMs: 350,
-  waitUntil: introReady,
-})
-const { display: roleLine } = useTypewriter(site.roles, { msPerChar: 45, pauseMs: 2000 })
+const focusTypewriter = { msPerChar: 45, pauseMs: 2000, startDelayMs: 400 }
+
+const { display: helloLine } = useTypewriter(['Hello World'], focusTypewriter)
+const { display: roleLine } = useTypewriter(site.roles, focusTypewriter)
 
 const { formatted: localTime } = useSiteClock(site.timeZone)
 
@@ -45,7 +43,7 @@ function closeBadgeCertificate() {
 
     <!-- Mobile: intro → visuals → rest. Desktop: left column | code + photo -->
     <div
-      class="relative z-10 mx-auto flex w-full min-w-0 max-w-6xl flex-col gap-8 lg:grid lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-12"
+      class="glass-section relative z-10 mx-auto flex w-full min-w-0 max-w-6xl flex-col gap-8 p-5 sm:p-8 lg:grid lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-12 lg:p-10"
     >
       <div class="hero-left contents min-w-0 lg:block">
         <div class="hero-intro order-1 min-w-0">
@@ -53,28 +51,18 @@ function closeBadgeCertificate() {
             v-reveal="{ type: 'blur' }"
             class="mb-3 font-mono text-sm text-slate-400"
           >
-            <span class="text-sky-400">$</span> ./run portfolio<span class="animate-pulse text-sky-300">_</span>
+            <span class="text-emerald-400">$</span> ./run portfolio<span class="animate-pulse text-emerald-300">_</span>
           </p>
 
           <h1
-            v-reveal="{ type: 'up', delay: 60 }"
-            class="font-display text-[clamp(2.25rem,9vw,5rem)] font-extrabold uppercase leading-[0.95] tracking-tight break-words"
+            class="hero-title font-display text-[clamp(2.25rem,9vw,5rem)] font-extrabold uppercase leading-[0.95] tracking-tight"
             aria-label="Hello World"
           >
-            <ClientOnly>
-              <span
-                class="hero-hello text-gradient-metal"
-                :class="{ 'hero-hello--done': helloDone }"
-              >{{ helloLine }}</span>
-              <template #fallback>
-                <span class="hero-hello text-gradient-metal inline-block min-h-[1em] min-w-[1ch]" aria-hidden="true"
-                  >&nbsp;</span
-                >
-              </template>
-            </ClientOnly><span
-              class="hero-cursor ml-0.5 inline-block font-mono font-normal text-sky-400"
-              aria-hidden="true"
-            >|</span>
+            <span class="hero-title__ghost text-gradient-metal" aria-hidden="true">Hello World</span>
+            <span
+              class="hero-hello text-gradient-metal"
+              suppresshydrationwarning
+            >{{ helloLine }}</span>
           </h1>
 
           <p
@@ -105,7 +93,7 @@ function closeBadgeCertificate() {
             class="mt-5 min-h-[2rem] break-words font-mono text-sm text-slate-100 sm:text-base"
           >
             <span class="text-slate-500">const focus =</span>
-            "<span class="text-violet-300">{{ roleLine }}</span><span class="animate-pulse text-sky-400">|</span>"
+            "<span class="text-lime-300">{{ roleLine }}</span><span class="animate-pulse text-emerald-400">|</span>"
           </p>
 
           <div
@@ -124,7 +112,7 @@ function closeBadgeCertificate() {
               size="large"
               tag="a"
               href="#projects"
-              class="!rounded-xl !border-white/20 !bg-white/5 !font-mono !text-slate-200 hover:!border-sky-400/35 hover:!bg-white/10 hover:!text-sky-200"
+              class="!rounded-xl !border-white/20 !bg-white/5 !font-mono !text-slate-200 hover:!border-emerald-400/35 hover:!bg-white/10 hover:!text-emerald-200"
             >
               git clone projects
             </TButton>
@@ -175,7 +163,7 @@ function closeBadgeCertificate() {
               >
                 <button
                   type="button"
-                  class="group flex w-full flex-col items-center gap-2 rounded-xl border border-white/10 bg-slate-950/40 p-3 transition hover:border-sky-400/50 hover:bg-slate-900/60"
+                  class="group flex w-full flex-col items-center gap-2 rounded-xl border border-white/10 bg-slate-950/40 p-3 transition hover:border-emerald-400/50 hover:bg-slate-900/60"
                   :title="`Verify ${item.title} certificate`"
                   :aria-label="`Verify ${item.title} certificate`"
                   @click="openBadgeCertificate(item)"
@@ -191,7 +179,7 @@ function closeBadgeCertificate() {
                       @error="onMediaError(item.badge)"
                     />
                   </span>
-                  <span class="text-center text-xs font-semibold leading-tight text-slate-100 group-hover:text-sky-300">
+                  <span class="text-center text-xs font-semibold leading-tight text-slate-100 group-hover:text-emerald-300">
                     {{ item.title }}
                   </span>
                 </button>

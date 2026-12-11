@@ -5,7 +5,7 @@ const year = new Date().getFullYear()
 <template>
   <footer class="px-5 py-10">
     <div
-      class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 rounded-2xl py-6 sm:flex-row"
+      class="glass-section mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 py-6 sm:flex-row"
     >
       <p class="text-sm text-slate-400">
         © {{ year }} · Built with Nuxt, Vue & TDesign

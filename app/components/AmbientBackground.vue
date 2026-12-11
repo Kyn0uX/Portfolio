@@ -1,10 +1,10 @@
 <template>
   <div class="pointer-events-none fixed inset-0 z-0 overflow-hidden" aria-hidden="true">
     <div
-      class="absolute -left-32 -top-20 h-[520px] w-[520px] animate-float rounded-full bg-sky-500/28 blur-[100px]"
+      class="absolute -left-32 -top-20 h-[520px] w-[520px] animate-float rounded-full bg-emerald-500/28 blur-[100px]"
     />
     <div
-      class="absolute right-0 top-1/3 h-[400px] w-[400px] animate-float-delayed rounded-full bg-violet-500/14 blur-[90px]"
+      class="absolute right-0 top-1/3 h-[400px] w-[400px] animate-float-delayed rounded-full bg-emerald-600/14 blur-[90px]"
     />
     <div
       class="absolute bottom-0 left-1/4 h-[450px] w-[450px] animate-float rounded-full bg-cyan-900/40 blur-[110px]"

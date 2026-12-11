@@ -9,7 +9,7 @@ const groups = computed(() => {
 
 <template>
   <section id="skills" data-scroll-section class="scroll-section relative px-5 py-24 sm:py-28">
-    <div class="mx-auto max-w-6xl">
+    <div class="glass-section mx-auto max-w-6xl p-5 sm:p-8 lg:p-10">
       <SectionHeading tag="// skills.json" title="Tech stack" />
 
       <div class="grid items-stretch gap-6 sm:grid-cols-2 lg:grid-cols-3">

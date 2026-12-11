@@ -23,7 +23,7 @@ function timeParts(time) {
 
 <template>
   <section id="stack" data-scroll-section class="scroll-section relative px-5 py-24 sm:py-28">
-    <div class="mx-auto max-w-6xl">
+    <div class="glass-section mx-auto max-w-6xl p-5 sm:p-8 lg:p-10">
       <SectionHeading tag="// git log" title="Career timeline" />
 
       <ol class="space-y-4">
@@ -37,14 +37,14 @@ function timeParts(time) {
             class="flex shrink-0 flex-col font-display text-lg font-bold leading-tight text-slate-200"
           >
             <span>{{ timeParts(entry.time).primary }}</span>
-            <span v-if="timeParts(entry.time).secondary" class="text-sky-400/90">{{
+            <span v-if="timeParts(entry.time).secondary" class="text-emerald-400/90">{{
               timeParts(entry.time).secondary
             }}</span>
           </time>
           <div class="min-w-0">
             <ul
               v-if="eventLines(entry.event).length > 1"
-              class="list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-400 marker:text-sky-500/70 sm:text-base"
+              class="list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-400 marker:text-emerald-500/70 sm:text-base"
             >
               <li v-for="(line, j) in eventLines(entry.event)" :key="j">
                 {{ line }}

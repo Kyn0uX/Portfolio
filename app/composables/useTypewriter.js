@@ -35,7 +35,8 @@ export function useTypewriter(phrases, options = {}) {
   }
 
   onMounted(() => {
-    timer = setTimeout(tick, 400)
+    const startDelayMs = options.startDelayMs ?? 400
+    timer = setTimeout(tick, startDelayMs)
   })
 
   onUnmounted(() => {

@@ -23,7 +23,7 @@ onUnmounted(() => {
     aria-hidden="true"
   >
     <div
-      class="h-full bg-gradient-to-r from-sky-600 via-violet-400 to-amber-200/90 transition-[width] duration-150 ease-out shadow-[0_0_12px_rgba(56,189,248,0.4)]"
+      class="h-full bg-gradient-to-r from-emerald-600 via-green-400 to-emerald-200/90 transition-[width] duration-150 ease-out shadow-[0_0_12px_rgba(0,255,65,0.35)]"
       :style="{ width: `${progress}%` }"
     />
   </div>

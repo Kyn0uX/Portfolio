@@ -94,7 +94,7 @@ function closePreview() {
     data-scroll-section
     class="scroll-section relative px-5 py-24 sm:py-28"
   >
-    <div class="mx-auto max-w-6xl">
+    <div class="glass-section mx-auto max-w-6xl p-5 sm:p-8 lg:p-10">
       <SectionHeading
         tag="// certs/"
         :title="`Credentials (${totalCount})`"
@@ -113,7 +113,7 @@ function closePreview() {
           class="mb-6 flex flex-wrap items-end justify-between gap-3 border-b border-white/10 pb-4"
         >
           <div>
-            <p class="section-kicker-sm"><span class="text-sky-400/70">//</span> {{ section.id }}/</p>
+            <p class="section-kicker-sm"><span class="text-emerald-400/70">//</span> {{ section.id }}/</p>
             <h3 class="font-display text-2xl font-bold tracking-tight text-slate-100 sm:text-3xl">
               {{ section.title }}
             </h3>
@@ -172,7 +172,7 @@ function closePreview() {
               <button
                 v-if="cert.image"
                 type="button"
-                class="mt-4 rounded-lg border border-white/20 bg-white/5 px-4 py-2 text-sm font-semibold text-slate-200 transition hover:border-sky-400/40 hover:text-sky-200"
+                class="mt-4 rounded-lg border border-white/20 bg-white/5 px-4 py-2 text-sm font-semibold text-slate-200 transition hover:border-emerald-400/40 hover:text-emerald-200"
                 @click.stop="openPreview(cert)"
               >
                 Preview

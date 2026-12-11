@@ -111,10 +111,10 @@ export const site = {
   ],
 
   roles: [
-    'Aspiring Full-Stack Developer',
+    'Full-Stack Developer',
     'QA & Testing',
-    'UI/UX & Creative Tools',
-    'Clean Code',
+    'Mentoring',
+    'UI/UX',
   ],
 
   about: [

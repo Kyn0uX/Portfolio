@@ -1,15 +1,8 @@
 <script setup>
 import { site } from '~/data/site'
 
-const { mediaUrl, onMediaError } = usePublicMedia()
-const introReady = inject('introReady', ref(true))
 const notify = useNotify()
 const copied = ref(false)
-const bgFailed = ref(false)
-
-const contactImage = computed(() => site.contact?.image ?? '')
-const bgUrl = computed(() => (contactImage.value ? mediaUrl(contactImage.value) : ''))
-const showBg = computed(() => Boolean(introReady.value && bgUrl.value && !bgFailed.value))
 
 async function copyEmail() {
   const text = site.email
@@ -36,43 +29,15 @@ async function copyEmail() {
     notify.warning('Copy failed — select the address and copy manually.')
   }
 }
-
-function onBgError() {
-  bgFailed.value = true
-  if (contactImage.value) onMediaError(contactImage.value)
-}
 </script>
 
 <template>
   <section
     id="contact"
     data-scroll-section
-    class="scroll-section relative min-h-[32rem] overflow-hidden px-5 py-24 sm:min-h-[36rem] sm:py-32"
+    class="scroll-section relative px-5 py-24 sm:py-32"
   >
-    <div class="pointer-events-none absolute inset-0 z-0" aria-hidden="true">
-      <img
-        v-if="showBg"
-        :src="bgUrl"
-        alt=""
-        class="absolute inset-0 h-full min-h-full w-full object-cover object-center"
-        loading="lazy"
-        decoding="async"
-        @error="onBgError"
-      />
-      <div
-        v-if="showBg"
-        class="absolute inset-0 bg-[#060a14]/25"
-      />
-      <div
-        class="absolute inset-0 bg-gradient-to-b from-[#060a14]/75 from-0% via-[#060a14]/15 via-45% to-[#060a14]/80"
-      />
-      <div
-        v-if="showBg"
-        class="absolute inset-0 backdrop-blur-[1px]"
-      />
-    </div>
-
-    <div class="relative z-10 mx-auto max-w-6xl">
+    <div class="glass-section relative z-10 mx-auto max-w-6xl p-5 sm:p-8 lg:p-10">
       <SectionHeading tag="// contact — EOF" title="Start a conversation" />
 
       <div
@@ -85,7 +50,7 @@ function onBgError() {
 
         <a
           :href="`mailto:${site.email}`"
-          class="mt-8 inline-block font-mono text-lg font-medium text-slate-200 underline-offset-4 transition hover:text-sky-300 hover:underline sm:text-xl"
+          class="mt-8 inline-block font-mono text-lg font-medium text-slate-200 underline-offset-4 transition hover:text-emerald-300 hover:underline sm:text-xl"
         >
           {{ site.email }}
         </a>
@@ -115,7 +80,7 @@ function onBgError() {
             :href="site.github"
             target="_blank"
             rel="noopener noreferrer"
-            class="font-mono text-slate-300 transition hover:text-sky-400"
+            class="font-mono text-slate-300 transition hover:text-emerald-400"
           >
             GitHub
           </a>
@@ -125,7 +90,7 @@ function onBgError() {
             :href="site.linkedin"
             target="_blank"
             rel="noopener noreferrer"
-            class="font-mono text-slate-300 transition hover:text-sky-400"
+            class="font-mono text-slate-300 transition hover:text-emerald-400"
           >
             LinkedIn
           </a>

@@ -26,7 +26,7 @@ export function useMatrixRain(canvasRef, options = {}) {
     if (!ctx) return
     ctx.fillStyle = 'rgba(5, 5, 5, 0.08)'
     ctx.fillRect(0, 0, w, h)
-    ctx.font = `${fontSize}px Share Tech Mono, monospace`
+    ctx.font = `${fontSize}px "JetBrains Mono", ui-monospace, monospace`
 
     for (let i = 0; i < drops.length; i++) {
       const char = chars[Math.floor(Math.random() * chars.length)]
@@ -34,7 +34,7 @@ export function useMatrixRain(canvasRef, options = {}) {
       const y = drops[i] * fontSize
 
       const isHead = Math.random() > 0.975
-      ctx.fillStyle = isHead ? '#ef4444' : `rgba(0, 255, 65, ${0.15 + Math.random() * 0.35})`
+      ctx.fillStyle = isHead ? '#86efac' : `rgba(0, 255, 65, ${0.35 + Math.random() * 0.45})`
       ctx.fillText(char, x, y)
 
       if (y > h && Math.random() > 0.975) drops[i] = 0
@@ -61,9 +61,8 @@ export function useMatrixRain(canvasRef, options = {}) {
   const stop = () => {
     window.removeEventListener('resize', resize)
     if (animationId) cancelAnimationFrame(animationId)
+    animationId = null
   }
-
-  onUnmounted(stop)
 
   return { start, stop }
 }

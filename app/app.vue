@@ -11,9 +11,9 @@ useHead({
 </script>
 
 <template>
-  <div class="relative min-h-screen overflow-x-clip bg-aurora">
+  <div class="relative min-h-screen overflow-x-clip bg-matrix">
     <ScrollProgress />
-    <AmbientBackground />
+    <MatrixBackground />
     <TheNavbar />
     <main class="relative z-10 min-w-0 overflow-x-clip">
       <HeroSection />

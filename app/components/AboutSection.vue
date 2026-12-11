@@ -37,7 +37,7 @@ const devStatRows = computed(() => (site.devStats ?? []).map((line) => parseDevS
 <template>
   <!-- No scroll-section parallax here — it blurs photos on many browsers -->
   <section id="about" class="relative px-5 py-24 sm:py-28">
-    <div class="mx-auto max-w-6xl">
+    <div class="glass-section mx-auto max-w-6xl p-5 sm:p-8 lg:p-10">
       <SectionHeading tag="// about.md" title="Who is Kyle?" />
 
       <div class="grid items-stretch gap-6 sm:grid-cols-2">
@@ -46,7 +46,7 @@ const devStatRows = computed(() => (site.devStats ?? []).map((line) => parseDevS
           class="scroll-section neo-surface flex h-full min-w-0 flex-col rounded-3xl p-6 transition hover:shadow-glass sm:p-7"
         >
           <header class="shrink-0 border-b border-white/10 pb-4">
-            <p class="section-kicker-sm"><span class="text-sky-400/70">//</span> about /</p>
+            <p class="section-kicker-sm"><span class="text-emerald-400/70">//</span> about /</p>
             <h3 class="mt-1 font-display text-lg font-bold tracking-tight text-slate-100 sm:text-xl">
               About me
             </h3>
@@ -70,7 +70,7 @@ const devStatRows = computed(() => (site.devStats ?? []).map((line) => parseDevS
           class="scroll-section neo-surface flex h-full min-w-0 flex-col rounded-3xl p-6 transition hover:shadow-glass sm:p-7"
         >
           <header class="shrink-0 border-b border-white/10 pb-4">
-            <p class="section-kicker-sm"><span class="text-sky-400/70">//</span> stats /</p>
+            <p class="section-kicker-sm"><span class="text-emerald-400/70">//</span> stats /</p>
             <h3 class="mt-1 font-display text-lg font-bold tracking-tight text-slate-100 sm:text-xl">
               Dev stats
             </h3>
@@ -85,7 +85,7 @@ const devStatRows = computed(() => (site.devStats ?? []).map((line) => parseDevS
                 :key="i"
                 class="flex gap-3 text-[0.9375rem] leading-[1.65] text-slate-300 sm:text-base sm:leading-7"
               >
-                <span class="mt-1 shrink-0 text-violet-400/85" aria-hidden="true">✓</span>
+                <span class="mt-1 shrink-0 text-lime-400/85" aria-hidden="true">✓</span>
                 <span class="min-w-0">
                   <span class="font-semibold text-slate-100">{{ row.label }}</span>
                   <template v-if="row.value">
@@ -127,7 +127,7 @@ const devStatRows = computed(() => (site.devStats ?? []).map((line) => parseDevS
           class="flex flex-col gap-1 px-3 pb-2 pt-3 sm:flex-row sm:items-center sm:justify-between"
         >
           <p class="font-mono text-sm leading-relaxed text-slate-400">
-            <span class="text-sky-400/65">//</span>
+            <span class="text-emerald-400/65">//</span>
             {{ site.media?.aboutCaption || 'Collaborating, brainstorming, and mentoring with college students' }}
           </p>
           <p class="font-mono text-xs text-slate-500 sm:text-sm">

@@ -121,7 +121,7 @@ onUnmounted(() => {
               :href="externalUrl"
               target="_blank"
               rel="noopener noreferrer"
-              class="font-mono text-xs text-sky-400/90 transition hover:text-sky-300"
+              class="font-mono text-xs text-emerald-400/90 transition hover:text-emerald-300"
             >
               Open in new tab ↗
             </a>
