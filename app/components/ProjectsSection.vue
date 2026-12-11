@@ -2,6 +2,7 @@
 import { site } from '~/data/site'
 
 const { mediaUrl, isVisible, onMediaError } = usePublicMedia()
+const introReady = inject('introReady', ref(true))
 
 const floatOpen = ref(false)
 const floatProject = ref(null)
@@ -66,11 +67,11 @@ function closeFloatModal() {
           class="liquid-border glass group overflow-hidden rounded-3xl transition hover:shadow-glass-lg"
         >
           <div
-            v-if="isVisible(project.image)"
-            class="relative aspect-[16/10] overflow-hidden"
+            v-if="introReady && isVisible(project.image)"
+            class="relative aspect-[16/10] overflow-hidden bg-slate-900/50"
           >
             <img
-              :src="mediaUrl(project.image)"
+              :src="introReady ? mediaUrl(project.image) : undefined"
               :alt="`${project.name} preview`"
               class="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"
               loading="lazy"

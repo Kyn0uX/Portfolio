@@ -36,6 +36,18 @@
       "options": { "cwd": "${workspaceFolder}" },
       "isBackground": true,
       "problemMatcher": []
+    },
+    {
+      "label": "GitHub profile README: open preview",
+      "type": "shell",
+      "command": "npm run preview:profile",
+      "options": { "cwd": "${workspaceFolder}" },
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
     }
   ]
 }

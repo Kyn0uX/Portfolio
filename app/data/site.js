@@ -5,10 +5,9 @@
  * ═══════════════════════════════════════════════════════════════════
  */
 
-import profilePhoto from '~/assets/media/profile.jpg'
 import aboutPhoto from '~/assets/media/who.jpg'
 
-/** Profile/about: app/assets/media/*.jpg. Certs/projects: public/uploads/… */
+/** About: app/assets/media/who.jpg. Hero/projects/certs: public/uploads/… (run `npm run optimize:media` after replacing photos). */
 export const site = {
   handle: 'kyle',
   name: 'Kyle',
@@ -89,7 +88,7 @@ export const site = {
   },
 
   media: {
-    profile: profilePhoto,
+    profile: '/uploads/profile-hero.webp',
     profileAlt: 'Kyle — full-stack developer',
     /** Crop focus — e.g. `center 15%` (higher face), `center top`, `center 35%` */
     profilePosition: 'center 18%',
@@ -199,7 +198,7 @@ export const site = {
       summary:
         "EcoSwims Web System — aggregated solid-waste intake, collection volumes, and sorted-material movement for monitoring and analysis.",
       stack: ['Nuxt', 'Vue', 'Node.js', 'JavaScript', 'Tailwind CSS', 'Laravel'],
-      image: '/uploads/Projects/Ecoswims.png',
+      image: '/uploads/Projects/Ecoswims.webp',
     },
     {
       id: 'portfolio',
@@ -209,7 +208,7 @@ export const site = {
       summary:
         'This site — Nuxt 3, Vue 3, Tailwind, smooth scroll, credential gallery, and static deploy to GitHub Pages.',
       stack: ['Nuxt', 'Vue', 'Tailwind CSS', 'TDesign'],
-      image: '/uploads/Projects/portfolio.png',
+      image: '/uploads/Projects/portfolio.webp',
     },
     {
       id: 'tictactoe',
@@ -219,7 +218,7 @@ export const site = {
       summary:
         "Tic Tac Toe game built with modern web technologies.",
       stack: ['CSS','JavaScript', 'HTML'],
-      image: '/uploads/Projects/tictactoe.png',
+      image: '/uploads/Projects/tictactoe.webp',
       button: {
         label: 'Play',
         url: 'https://kyn0ux.github.io/Titactoe-Game/',

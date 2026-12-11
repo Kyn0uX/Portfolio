@@ -8,6 +8,8 @@
     "dev:clean": "nuxt cleanup && nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
+    "preview:profile": "node scripts/preview-github-profile.mjs",
+    "optimize:media": "node scripts/optimize-media.mjs",
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
@@ -19,6 +21,7 @@
   },
   "devDependencies": {
     "@nuxtjs/tailwindcss": "^6.14.0",
+    "sharp": "^0.35.6",
     "typescript": "^5.8.2"
   },
   "overrides": {

@@ -27,6 +27,11 @@ export default defineNuxtConfig({
     publicAssets: [{ dir: publicDir, maxAge: 60 * 60 * 24 * 7 }],
     routeRules: {
       '/**': { headers: securityHeaders },
+      '/uploads/**': {
+        headers: {
+          'Cache-Control': 'public, max-age=31536000, immutable',
+        },
+      },
     },
   },
   compatibilityDate: '2025-07-15',

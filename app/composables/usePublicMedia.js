@@ -1,6 +1,6 @@
 /** Resolve optional media paths; hide broken assets gracefully in the UI. */
 export function usePublicMedia() {
-  const failed = ref(new Set())
+  const failed = useState('public-media-failed', () => ({}))
   const baseURL = useRuntimeConfig().app.baseURL || '/'
 
   function mediaUrl(path) {
@@ -19,13 +19,23 @@ export function usePublicMedia() {
   function isVisible(path) {
     const url = mediaUrl(path)
     if (!url) return false
-    return !failed.value.has(url)
+    return !failed.value[url]
   }
 
   function onMediaError(path) {
     const url = mediaUrl(path)
-    if (url) failed.value.add(url)
+    if (url && !failed.value[url]) {
+      failed.value = { ...failed.value, [url]: true }
+    }
   }
 
-  return { mediaUrl, isVisible, onMediaError }
+  /** Vite asset URL or `/uploads/…` path → resolved src for `<img>`. */
+  function resolveSrc(source) {
+    if (!source) return null
+    if (typeof source !== 'string') return source
+    if (source.startsWith('/uploads/')) return mediaUrl(source)
+    return source
+  }
+
+  return { mediaUrl, isVisible, onMediaError, resolveSrc }
 }

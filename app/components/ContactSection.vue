@@ -2,13 +2,14 @@
 import { site } from '~/data/site'
 
 const { mediaUrl, onMediaError } = usePublicMedia()
+const introReady = inject('introReady', ref(true))
 const notify = useNotify()
 const copied = ref(false)
 const bgFailed = ref(false)
 
 const contactImage = computed(() => site.contact?.image ?? '')
 const bgUrl = computed(() => (contactImage.value ? mediaUrl(contactImage.value) : ''))
-const showBg = computed(() => Boolean(bgUrl.value && !bgFailed.value))
+const showBg = computed(() => Boolean(introReady.value && bgUrl.value && !bgFailed.value))
 
 async function copyEmail() {
   const text = site.email
@@ -54,7 +55,8 @@ function onBgError() {
         :src="bgUrl"
         alt=""
         class="absolute inset-0 h-full min-h-full w-full object-cover object-center"
-        loading="eager"
+        loading="lazy"
+        decoding="async"
         @error="onBgError"
       />
       <div

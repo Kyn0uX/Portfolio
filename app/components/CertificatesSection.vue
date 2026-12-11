@@ -2,6 +2,7 @@
 import { site } from '~/data/site'
 
 const { mediaUrl, isVisible, onMediaError } = usePublicMedia()
+const introReady = inject('introReady', ref(true))
 const preview = ref(null)
 const previewOpen = ref(false)
 
@@ -66,7 +67,12 @@ const groupedSections = computed(() => {
 const totalCount = computed(() => sortedCerts.value.length)
 
 function hasImage(cert) {
-  return Boolean(cert.image && isVisible(cert.image))
+  return Boolean(introReady.value && cert.image && isVisible(cert.image))
+}
+
+function certSrc(cert) {
+  if (!introReady.value || !cert?.image || !isVisible(cert.image)) return undefined
+  return mediaUrl(cert.image)
 }
 
 function openPreview(cert) {
@@ -132,9 +138,9 @@ function closePreview() {
             >
               <img
                 v-if="hasImage(cert)"
-                :src="mediaUrl(cert.image)"
+                :src="certSrc(cert)"
                 :alt="cert.title"
-                class="h-full w-full object-contain bg-slate-950 p-1 transition duration-500 group-hover:scale-[1.02]"
+                class="h-full w-full object-contain bg-slate-900/70 p-1 transition duration-500 group-hover:scale-[1.02]"
                 loading="lazy"
                 @error="onMediaError(cert.image)"
               />

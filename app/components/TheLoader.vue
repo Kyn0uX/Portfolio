@@ -78,16 +78,17 @@ function startDecodeSequence() {
 }
 
 async function waitForReady() {
+  /** DOM + fonts only — do not wait on `load` (cert/project images are MBs). */
   const jobs = [
     new Promise((resolve) => {
-      if (document.readyState === 'complete') resolve()
-      else window.addEventListener('load', resolve, { once: true })
+      if (document.readyState === 'interactive' || document.readyState === 'complete') resolve()
+      else document.addEventListener('DOMContentLoaded', resolve, { once: true })
     }),
   ]
   if (document.fonts?.ready) jobs.push(document.fonts.ready)
   await Promise.race([
     Promise.all(jobs),
-    new Promise((resolve) => setTimeout(resolve, 4500)),
+    new Promise((resolve) => setTimeout(resolve, 2800)),
   ])
 }
 
